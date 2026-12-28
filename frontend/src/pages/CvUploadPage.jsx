@@ -290,7 +290,7 @@ export default function CvUploadPage({ onExtracted, initialResult }) {
                 )}
 
                 {hasCv ? null : (
-                  <div className="cv-dropzone ${dragging ? "drag-active" : ""}"
+                  <div className="cv-dropzone"
                     onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
                     onDragLeave={() => setDragging(false)}
                     onDrop={(e) => { e.preventDefault(); setDragging(false); pick(e.dataTransfer.files?.[0]); }}
