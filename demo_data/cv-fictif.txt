@@ -1,0 +1,36 @@
+Camille Navarro — Développeuse Frontend
+camille.navarro@exemple.fr · Lyon · Portfolio : camille-navarro.exemple.fr
+
+PROFIL
+Développeuse frontend avec 3 ans d'expérience en React et TypeScript,
+spécialisée dans les interfaces accessibles et les performances web.
+Je travaille en équipe Agile, avec revues de code et tests automatisés.
+
+EXPÉRIENCE
+Développeuse Frontend — Studio Pixel (2022 – aujourd'hui)
+- Développement d'une application SaaS React / TypeScript (50+ écrans)
+- Intégration d'API REST documentées (OpenAPI) avec React Query
+- Mise en accessibilité RGAA : navigation clavier, contrastes, ARIA
+- Réduction du temps de chargement initial de 40 % (code-splitting, lazy loading)
+- Tests unitaires et d'intégration avec Vitest et Testing Library
+- Revue de code et mentoring d'un développeur junior
+
+Développeuse Junior — Agence Web Horizon (2021 – 2022)
+- Intégration HTML/CSS responsive de maquettes Figma
+- Sites vitrines et e-commerce (JavaScript, CSS moderne)
+- Optimisation SEO technique et performance (Core Web Vitals)
+
+PROJETS PERSONNELS
+- Application open source de réservation de salles (React, Node.js)
+- Portfolio avec génération statique et mode sombre
+
+COMPÉTENCES TECHNIQUES
+React, TypeScript, JavaScript, CSS, HTML5, API REST, Git,
+Vitest, Testing Library, Figma, Agile / Scrum, accessibilité RGAA
+
+FORMATION
+Master Informatique, parcours Développement Web — Université Lumière Lyon 2 (2021)
+Licence Informatique — Université Claude Bernard Lyon 1 (2019)
+
+LANGUES
+Français : langue maternelle · Anglais : courant (lecture technique)

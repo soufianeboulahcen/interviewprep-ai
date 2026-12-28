@@ -1,0 +1,2665 @@
+[
+  {
+    "id": "8222445b-1ead-4f16-bc76-40e8f1926954",
+    "status": "completed",
+    "createdAt": "2026-12-25T09:11:02.858Z",
+    "finishedAt": "2026-12-25T09:11:02.878Z",
+    "restartCount": 0,
+    "questions": [
+      {
+        "id": "q1",
+        "category": "hr",
+        "question": "Tell me about yourself, Jane — and why you are interested in the Frontend Developer position at Beta Studio (demo).",
+        "rationale": "Classic opening question, tailored to the target role (“Frontend Developer”) at Beta Studio (demo).",
+        "evidence": {
+          "job": "Target role: Frontend Developer"
+        }
+      },
+      {
+        "id": "q2",
+        "category": "hr",
+        "question": "What appeals to you most about this Frontend Developer role, and what do you know about Beta Studio (demo)",
+        "rationale": "Interviewers check motivation and company research early. Connect your answer to concrete requirements in the posting.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q3",
+        "category": "hr",
+        "question": "Where do you see yourself professionally in the next 2–3 years, and how does this role fit that path?",
+        "rationale": "Tests ambition realism and retention risk for this specific position.",
+        "evidence": {}
+      },
+      {
+        "id": "q4",
+        "category": "technical",
+        "question": "You list TypeScript on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions TypeScript, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "TypeScript"
+        }
+      },
+      {
+        "id": "q5",
+        "category": "technical",
+        "question": "You list React on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions React, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q6",
+        "category": "technical",
+        "question": "You list CSS on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions CSS, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "job": "Experience with React, TypeScript and CSS",
+          "skill": "CSS"
+        }
+      },
+      {
+        "id": "q7",
+        "category": "technical",
+        "question": "You list REST APIs on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions REST APIs, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "REST APIs"
+        }
+      },
+      {
+        "id": "q8",
+        "category": "technical",
+        "question": "This posting lists Testing as a requirement, but it is not mentioned in your CV. How would you approach a first real task using Testing, and how are you closing that gap?",
+        "rationale": "Testing is a mandatory requirement in the job description (“Write unit testing and perform code reviews”) and does not appear in your CV. Prepare an honest, concrete plan — do not claim experience you do not have.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews",
+          "skill": "Testing"
+        }
+      },
+      {
+        "id": "q9",
+        "category": "behavioral",
+        "question": "Give an example of a time you had to explain a complex technical idea to a non-technical audience. How did you adapt?",
+        "rationale": "Communication is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Strong communication and teamwork skills",
+          "skill": "Communication"
+        }
+      },
+      {
+        "id": "q10",
+        "category": "behavioral",
+        "question": "Describe a time you had to work closely with others to deliver something difficult. What was your role, and what was the outcome?",
+        "rationale": "Teamwork is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "Teamwork"
+        }
+      },
+      {
+        "id": "q11",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: TypeScript, React, REST APIs). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "skill": "TypeScript, React, REST APIs"
+        }
+      },
+      {
+        "id": "q12",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React, CSS). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "skill": "React, CSS"
+        }
+      },
+      {
+        "id": "q13",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user rete” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user rete",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q14",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Develop responsive web applications using React and TypeScript”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q15",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Integrate REST APIs and collaborate with backend engineers”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      },
+      {
+        "id": "q16",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Write unit testing and perform code reviews”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews"
+        }
+      },
+      {
+        "id": "q17",
+        "category": "role",
+        "question": "This role asks for about 3+ years of experience. How would you summarize the experience you bring that is closest to that expectation?",
+        "rationale": "The job description explicitly mentions 3 years of experience. Answer from your CV timeline — do not inflate it.",
+        "evidence": {
+          "job": "Experience requirement: 3+ years"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user rete",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": [
+      {
+        "questionId": "q9",
+        "answer": "When I was working on the interview preparation platform at Acme, our team had a tight deadline because the release date moved up. My responsibility was the frontend dashboard. First I broke the work into small tasks, then I built the components with React and TypeScript, and finally I tested everything with my teammate. For example, I redesigned the loading states, which reduced user complaints. As a result, we delivered two days early, improved retention by 20%, and I learned to estimate better.",
+        "evaluation": {
+          "overallScore": 64,
+          "band": "Solid rehearsal",
+          "disclaimer": "Indicative rehearsal score derived only from text signals in this answer (overlap, structure, elements present). It is NOT an objective measure of employability or real competence.",
+          "criteria": {
+            "relevance": {
+              "score": 58,
+              "explanation": "Overlap with the question's key terms: 10% of distinct question terms appear in your answer (83 words)."
+            },
+            "clarity": {
+              "score": 75,
+              "explanation": "5 sentence(s), average 17 words each, 6 structure connector(s) (first/then/because…). Shorter sentences + signposts usually read clearer."
+            },
+            "completeness": {
+              "score": 60,
+              "explanation": "Length/depth signal: 83 words for a question asking for an example."
+            },
+            "examples": {
+              "score": 77,
+              "explanation": "1 concrete number(s), 5 past-tense action verb(s), explicit example marker."
+            },
+            "alignment": {
+              "score": 61,
+              "explanation": "Your answer mentions TypeScript, React of the 10 skills detected in the job description (TypeScript, React, Vue.js, CSS, REST APIs, GraphQL…)."
+            }
+          },
+          "strengths": [
+            "Clear, structured expression (signposting/connectors present).",
+            "Supports claims with concrete actions/numbers."
+          ],
+          "weaknesses": [],
+          "suggestions": [],
+          "improvedExample": "Suggested stronger structure for YOUR answer — placeholders [...] must be filled with your own real facts; nothing below invents experience for you:\n1. Situation — context: “When I was working on the interview preparation platform at Acme, our team had a tight deadline because the release date moved up.” (from your answer)\n2. Task — your goal/responsibility: “My responsibility was the frontend dashboard.”\n3. Action — what you personally did: “First I broke the work into small tasks, then I built the components with React and TypeScript, and finally I tested everything with my teammate.”\n4. Result — outcome: “For example, I redesigned the loading states, which reduced user complaints.”",
+          "followUp": null
+        },
+        "followUp": null,
+        "followUpAnswer": null,
+        "followUpEvaluation": null,
+        "answeredAt": "2026-12-25T09:11:02.862Z"
+      },
+      {
+        "questionId": "q4",
+        "answer": "At Acme I built dashboards in React and TypeScript for 3 years, using REST APIs, and verified results with user testing, which improved retention by 20 percent. I also used Git and Docker in daily workflows.",
+        "evaluation": {
+          "overallScore": 59,
+          "band": "Developing",
+          "disclaimer": "Indicative rehearsal score derived only from text signals in this answer (overlap, structure, elements present). It is NOT an objective measure of employability or real competence.",
+          "criteria": {
+            "relevance": {
+              "score": 58,
+              "explanation": "Overlap with the question's key terms: 13% of distinct question terms appear in your answer (36 words)."
+            },
+            "clarity": {
+              "score": 37,
+              "explanation": "2 sentence(s), average 18 words each, 0 structure connector(s) (first/then/because…). Shorter sentences + signposts usually read clearer."
+            },
+            "completeness": {
+              "score": 35,
+              "explanation": "Length/depth signal: 36 words."
+            },
+            "technicalAccuracy": {
+              "score": 70,
+              "explanation": "Technical terms aligned with the question/your CV: TypeScript, React, REST APIs."
+            },
+            "examples": {
+              "score": 73,
+              "explanation": "2 concrete number(s), 2 past-tense action verb(s), no explicit example marker."
+            },
+            "alignment": {
+              "score": 95,
+              "explanation": "Your answer mentions TypeScript, React, REST APIs, Testing of the 10 skills detected in the job description (TypeScript, React, Vue.js, CSS, REST APIs, GraphQL…)."
+            }
+          },
+          "strengths": [
+            "Uses relevant technical vocabulary (TypeScript, React, REST APIs) aligned with the question/CV.",
+            "Supports claims with concrete actions/numbers.",
+            "Explicitly connects to skills required by this job."
+          ],
+          "weaknesses": [
+            "The answer is hard to follow structurally.",
+            "The answer is too thin — key elements are missing."
+          ],
+          "suggestions": [
+            "Use signposts — “First…, then…, finally…” — and one idea per sentence.",
+            "Develop the answer: add context, what YOU did, and the outcome."
+          ],
+          "improvedExample": "Suggested stronger structure for YOUR answer — placeholders [...] must be filled with your own real facts; nothing below invents experience for you:\n1. Direct answer about TypeScript: “At Acme I built dashboards in React and TypeScript for 3 years, using REST APIs, and verified results with user testing, which improved retention by 20 percent.”\n2. How you applied it in practice: [one real task/project from YOUR experience — if you have not used it yet, say so honestly and describe how you are learning it]\n3. Outcome/limits: “At Acme I built dashboards in React and TypeScript for 3 years, using REST APIs, and verified results with user testing, which improved retention by 20 percent.”",
+          "followUp": "Could you develop that a little more? What was the context, what exactly did you do, and what came out of it?"
+        },
+        "followUp": {
+          "question": "Could you develop that a little more? What was the context, what exactly did you do, and what came out of it?"
+        },
+        "followUpAnswer": null,
+        "followUpEvaluation": null,
+        "answeredAt": "2026-12-25T09:11:02.868Z"
+      },
+      {
+        "questionId": "q1",
+        "answer": "I am a frontend developer with 3 years of React and TypeScript experience at Acme. I want this role because it combines product work with REST APIs, and I enjoy building usable interfaces that measurably help users, for example when I improved retention by 20 percent on a preparation platform.",
+        "evaluation": {
+          "overallScore": 71,
+          "band": "Solid rehearsal",
+          "disclaimer": "Indicative rehearsal score derived only from text signals in this answer (overlap, structure, elements present). It is NOT an objective measure of employability or real competence.",
+          "criteria": {
+            "relevance": {
+              "score": 90,
+              "explanation": "Overlap with the question's key terms: 20% of distinct question terms appear in your answer (50 words)."
+            },
+            "clarity": {
+              "score": 49,
+              "explanation": "2 sentence(s), average 25 words each, 2 structure connector(s) (first/then/because…). Shorter sentences + signposts usually read clearer."
+            },
+            "completeness": {
+              "score": 60,
+              "explanation": "Length/depth signal: 50 words."
+            },
+            "examples": {
+              "score": 66,
+              "explanation": "2 concrete number(s), 1 past-tense action verb(s), explicit example marker."
+            },
+            "alignment": {
+              "score": 79,
+              "explanation": "Your answer mentions TypeScript, React, REST APIs of the 10 skills detected in the job description (TypeScript, React, Vue.js, CSS, REST APIs, GraphQL…)."
+            }
+          },
+          "strengths": [
+            "Directly addresses the question being asked.",
+            "Supports claims with concrete actions/numbers.",
+            "Explicitly connects to skills required by this job."
+          ],
+          "weaknesses": [
+            "The answer is hard to follow structurally."
+          ],
+          "suggestions": [
+            "Use signposts — “First…, then…, finally…” — and one idea per sentence."
+          ],
+          "improvedExample": "Suggested stronger structure for YOUR answer — placeholders [...] must be filled with your own real facts; nothing below invents experience for you:\n1. Lead sentence (from your answer): “I am a frontend developer with 3 years of React and TypeScript experience at Acme.”\n2. Evidence: [one concrete example from your CV/projects — action + outcome]\n3. Link to this role: [connect that evidence to a requirement in the job description]",
+          "followUp": null
+        },
+        "followUp": null,
+        "followUpAnswer": null,
+        "followUpEvaluation": null,
+        "answeredAt": "2026-12-25T09:11:02.873Z"
+      }
+    ]
+  },
+  {
+    "id": "09b32cdb-9151-4e3f-af18-f11d763f99a8",
+    "status": "in_progress",
+    "createdAt": "2026-12-25T10:30:12.074Z",
+    "finishedAt": null,
+    "restartCount": 1,
+    "questions": [
+      {
+        "id": "q1",
+        "category": "hr",
+        "question": "Tell me about yourself, Jane — and why you are interested in the Frontend Developer position at Beta Studio (demo).",
+        "rationale": "Classic opening question, tailored to the target role (“Frontend Developer”) at Beta Studio (demo).",
+        "evidence": {
+          "job": "Target role: Frontend Developer"
+        }
+      },
+      {
+        "id": "q2",
+        "category": "hr",
+        "question": "What appeals to you most about this Frontend Developer role, and what do you know about Beta Studio (demo)",
+        "rationale": "Interviewers check motivation and company research early. Connect your answer to concrete requirements in the posting.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q3",
+        "category": "hr",
+        "question": "Where do you see yourself professionally in the next 2–3 years, and how does this role fit that path?",
+        "rationale": "Tests ambition realism and retention risk for this specific position.",
+        "evidence": {}
+      },
+      {
+        "id": "q4",
+        "category": "technical",
+        "question": "You list TypeScript on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions TypeScript, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "TypeScript"
+        }
+      },
+      {
+        "id": "q5",
+        "category": "technical",
+        "question": "You list React on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions React, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q6",
+        "category": "technical",
+        "question": "You list CSS on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions CSS, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "job": "Experience with React, TypeScript and CSS",
+          "skill": "CSS"
+        }
+      },
+      {
+        "id": "q7",
+        "category": "technical",
+        "question": "You list REST APIs on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions REST APIs, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "REST APIs"
+        }
+      },
+      {
+        "id": "q8",
+        "category": "technical",
+        "question": "This posting lists Testing as a requirement, but it is not mentioned in your CV. How would you approach a first real task using Testing, and how are you closing that gap?",
+        "rationale": "Testing is a mandatory requirement in the job description (“Write unit testing and perform code reviews”) and does not appear in your CV. Prepare an honest, concrete plan — do not claim experience you do not have.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews",
+          "skill": "Testing"
+        }
+      },
+      {
+        "id": "q9",
+        "category": "behavioral",
+        "question": "Give an example of a time you had to explain a complex technical idea to a non-technical audience. How did you adapt?",
+        "rationale": "Communication is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Strong communication and teamwork skills",
+          "skill": "Communication"
+        }
+      },
+      {
+        "id": "q10",
+        "category": "behavioral",
+        "question": "Describe a time you had to work closely with others to deliver something difficult. What was your role, and what was the outcome?",
+        "rationale": "Teamwork is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "Teamwork"
+        }
+      },
+      {
+        "id": "q11",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: TypeScript, React, REST APIs). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "skill": "TypeScript, React, REST APIs"
+        }
+      },
+      {
+        "id": "q12",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React, CSS). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "skill": "React, CSS"
+        }
+      },
+      {
+        "id": "q13",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q14",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Develop responsive web applications using React and TypeScript”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q15",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Integrate REST APIs and collaborate with backend engineers”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      },
+      {
+        "id": "q16",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Write unit testing and perform code reviews”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews"
+        }
+      },
+      {
+        "id": "q17",
+        "category": "role",
+        "question": "This role asks for about 3+ years of experience. How would you summarize the experience you bring that is closest to that expectation?",
+        "rationale": "The job description explicitly mentions 3 years of experience. Answer from your CV timeline — do not inflate it.",
+        "evidence": {
+          "job": "Experience requirement: 3+ years"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": []
+  },
+  {
+    "id": "cb2be052-3300-4453-8a30-17d12ff4c5f4",
+    "status": "in_progress",
+    "createdAt": "2026-12-25T10:30:12.119Z",
+    "finishedAt": null,
+    "restartCount": 0,
+    "questions": [
+      {
+        "id": "t1",
+        "category": "technical",
+        "question": "Walk me through your GraphQL experience.",
+        "rationale": "gap",
+        "evidence": {
+          "skill": "GraphQL"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": [
+      {
+        "questionId": "t1",
+        "answer": "I have 5 years of experience with GraphQL and I used GraphQL every day in production.",
+        "evaluation": {
+          "overallScore": 51,
+          "band": "Developing",
+          "disclaimer": "Indicative rehearsal score derived only from text signals in this answer (overlap, structure, elements present). It is NOT an objective measure of employability or real competence.",
+          "criteria": {
+            "relevance": {
+              "score": 100,
+              "explanation": "Overlap with the question's key terms: 67% of distinct question terms appear in your answer (16 words)."
+            },
+            "clarity": {
+              "score": 25,
+              "explanation": "1 sentence(s), average 16 words each, 0 structure connector(s) (first/then/because…). Shorter sentences + signposts usually read clearer."
+            },
+            "completeness": {
+              "score": 35,
+              "explanation": "Length/depth signal: 16 words."
+            },
+            "technicalAccuracy": {
+              "score": 40,
+              "explanation": "Technical terms aligned with the question/your CV: GraphQL."
+            },
+            "examples": {
+              "score": 32,
+              "explanation": "1 concrete number(s), 0 past-tense action verb(s), no explicit example marker."
+            },
+            "alignment": {
+              "score": 43,
+              "explanation": "Your answer mentions GraphQL of the 10 skills detected in the job description (TypeScript, React, Vue.js, CSS, REST APIs, GraphQL…)."
+            }
+          },
+          "strengths": [
+            "Directly addresses the question being asked."
+          ],
+          "weaknesses": [
+            "The answer is hard to follow structurally.",
+            "The answer is too thin — key elements are missing.",
+            "You claim experience with GraphQL, but your CV does not mention it — interviewers verify CV claims.",
+            "Claims are generic — no concrete example, action, or result is given.",
+            "The answer does not connect to the job's stated requirements."
+          ],
+          "suggestions": [
+            "Use signposts — “First…, then…, finally…” — and one idea per sentence.",
+            "Develop the answer: add context, what YOU did, and the outcome.",
+            "For GraphQL: be honest about your current level and describe how you are learning it, rather than claiming experience.",
+            "Anchor the answer in ONE real example: what you did (action verb) and a measurable/verifiable outcome if you have one.",
+            "Tie your example back to the job: “…which is exactly what this role needs when …”."
+          ],
+          "improvedExample": "Suggested stronger structure for YOUR answer — placeholders [...] must be filled with your own real facts; nothing below invents experience for you:\n1. Direct answer about GraphQL: “I have 5 years of experience with GraphQL and I used GraphQL every day in production.”\n2. How you applied it in practice: [one real task/project from YOUR experience — if you have not used it yet, say so honestly and describe how you are learning it]\n3. Outcome/limits: [add the result or what you would do differently]",
+          "followUp": "Can you be more specific about GraphQL? Which tool or method did you use, on what task, and how did you verify the result?"
+        },
+        "followUp": {
+          "question": "Can you be more specific about GraphQL? Which tool or method did you use, on what task, and how did you verify the result?"
+        },
+        "followUpAnswer": null,
+        "followUpEvaluation": null,
+        "answeredAt": "2026-12-25T10:30:12.126Z"
+      }
+    ]
+  },
+  {
+    "id": "b0448ec4-6afa-42ba-bdf3-4c0da5035018",
+    "status": "in_progress",
+    "createdAt": "2026-12-25T11:10:43.550Z",
+    "finishedAt": null,
+    "restartCount": 1,
+    "questions": [
+      {
+        "id": "q1",
+        "category": "hr",
+        "question": "Tell me about yourself, Jane — and why you are interested in the Frontend Developer position at Beta Studio (demo).",
+        "rationale": "Classic opening question, tailored to the target role (“Frontend Developer”) at Beta Studio (demo).",
+        "evidence": {
+          "job": "Target role: Frontend Developer"
+        }
+      },
+      {
+        "id": "q2",
+        "category": "hr",
+        "question": "What appeals to you most about this Frontend Developer role, and what do you know about Beta Studio (demo)",
+        "rationale": "Interviewers check motivation and company research early. Connect your answer to concrete requirements in the posting.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q3",
+        "category": "hr",
+        "question": "Where do you see yourself professionally in the next 2–3 years, and how does this role fit that path?",
+        "rationale": "Tests ambition realism and retention risk for this specific position.",
+        "evidence": {}
+      },
+      {
+        "id": "q4",
+        "category": "technical",
+        "question": "You list TypeScript on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions TypeScript, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "TypeScript"
+        }
+      },
+      {
+        "id": "q5",
+        "category": "technical",
+        "question": "You list React on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions React, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q6",
+        "category": "technical",
+        "question": "You list CSS on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions CSS, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "job": "Experience with React, TypeScript and CSS",
+          "skill": "CSS"
+        }
+      },
+      {
+        "id": "q7",
+        "category": "technical",
+        "question": "You list REST APIs on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions REST APIs, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "REST APIs"
+        }
+      },
+      {
+        "id": "q8",
+        "category": "technical",
+        "question": "This posting lists Testing as a requirement, but it is not mentioned in your CV. How would you approach a first real task using Testing, and how are you closing that gap?",
+        "rationale": "Testing is a mandatory requirement in the job description (“Write unit testing and perform code reviews”) and does not appear in your CV. Prepare an honest, concrete plan — do not claim experience you do not have.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews",
+          "skill": "Testing"
+        }
+      },
+      {
+        "id": "q9",
+        "category": "behavioral",
+        "question": "Give an example of a time you had to explain a complex technical idea to a non-technical audience. How did you adapt?",
+        "rationale": "Communication is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Strong communication and teamwork skills",
+          "skill": "Communication"
+        }
+      },
+      {
+        "id": "q10",
+        "category": "behavioral",
+        "question": "Describe a time you had to work closely with others to deliver something difficult. What was your role, and what was the outcome?",
+        "rationale": "Teamwork is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "Teamwork"
+        }
+      },
+      {
+        "id": "q11",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: TypeScript, React, REST APIs). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "skill": "TypeScript, React, REST APIs"
+        }
+      },
+      {
+        "id": "q12",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React, CSS). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "skill": "React, CSS"
+        }
+      },
+      {
+        "id": "q13",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q14",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Develop responsive web applications using React and TypeScript”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q15",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Integrate REST APIs and collaborate with backend engineers”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      },
+      {
+        "id": "q16",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Write unit testing and perform code reviews”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews"
+        }
+      },
+      {
+        "id": "q17",
+        "category": "role",
+        "question": "This role asks for about 3+ years of experience. How would you summarize the experience you bring that is closest to that expectation?",
+        "rationale": "The job description explicitly mentions 3 years of experience. Answer from your CV timeline — do not inflate it.",
+        "evidence": {
+          "job": "Experience requirement: 3+ years"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": []
+  },
+  {
+    "id": "bafe0c15-037e-455a-b09f-9e36874d7a2d",
+    "status": "in_progress",
+    "createdAt": "2026-12-25T11:10:43.611Z",
+    "finishedAt": null,
+    "restartCount": 0,
+    "questions": [
+      {
+        "id": "t1",
+        "category": "technical",
+        "question": "Walk me through your GraphQL experience.",
+        "rationale": "gap",
+        "evidence": {
+          "skill": "GraphQL"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": [
+      {
+        "questionId": "t1",
+        "answer": "I have 5 years of experience with GraphQL and I used GraphQL every day in production.",
+        "evaluation": {
+          "overallScore": 51,
+          "band": "Developing",
+          "disclaimer": "Indicative rehearsal score derived only from text signals in this answer (overlap, structure, elements present). It is NOT an objective measure of employability or real competence.",
+          "criteria": {
+            "relevance": {
+              "score": 100,
+              "explanation": "Overlap with the question's key terms: 67% of distinct question terms appear in your answer (16 words)."
+            },
+            "clarity": {
+              "score": 25,
+              "explanation": "1 sentence(s), average 16 words each, 0 structure connector(s) (first/then/because…). Shorter sentences + signposts usually read clearer."
+            },
+            "completeness": {
+              "score": 35,
+              "explanation": "Length/depth signal: 16 words."
+            },
+            "technicalAccuracy": {
+              "score": 40,
+              "explanation": "Technical terms aligned with the question/your CV: GraphQL."
+            },
+            "examples": {
+              "score": 32,
+              "explanation": "1 concrete number(s), 0 past-tense action verb(s), no explicit example marker."
+            },
+            "alignment": {
+              "score": 43,
+              "explanation": "Your answer mentions GraphQL of the 10 skills detected in the job description (TypeScript, React, Vue.js, CSS, REST APIs, GraphQL…)."
+            }
+          },
+          "strengths": [
+            "Directly addresses the question being asked."
+          ],
+          "weaknesses": [
+            "The answer is hard to follow structurally.",
+            "The answer is too thin — key elements are missing.",
+            "You claim experience with GraphQL, but your CV does not mention it — interviewers verify CV claims.",
+            "Claims are generic — no concrete example, action, or result is given.",
+            "The answer does not connect to the job's stated requirements."
+          ],
+          "suggestions": [
+            "Use signposts — “First…, then…, finally…” — and one idea per sentence.",
+            "Develop the answer: add context, what YOU did, and the outcome.",
+            "For GraphQL: be honest about your current level and describe how you are learning it, rather than claiming experience.",
+            "Anchor the answer in ONE real example: what you did (action verb) and a measurable/verifiable outcome if you have one.",
+            "Tie your example back to the job: “…which is exactly what this role needs when …”."
+          ],
+          "improvedExample": "Suggested stronger structure for YOUR answer — placeholders [...] must be filled with your own real facts; nothing below invents experience for you:\n1. Direct answer about GraphQL: “I have 5 years of experience with GraphQL and I used GraphQL every day in production.”\n2. How you applied it in practice: [one real task/project from YOUR experience — if you have not used it yet, say so honestly and describe how you are learning it]\n3. Outcome/limits: [add the result or what you would do differently]",
+          "followUp": "Can you be more specific about GraphQL? Which tool or method did you use, on what task, and how did you verify the result?"
+        },
+        "followUp": {
+          "question": "Can you be more specific about GraphQL? Which tool or method did you use, on what task, and how did you verify the result?"
+        },
+        "followUpAnswer": null,
+        "followUpEvaluation": null,
+        "answeredAt": "2026-12-25T11:10:43.619Z"
+      }
+    ]
+  },
+  {
+    "id": "b1cba27a-79aa-4e02-95fb-4a53ddfff9ed",
+    "status": "in_progress",
+    "createdAt": "2026-12-27T11:55:48.630Z",
+    "finishedAt": null,
+    "restartCount": 1,
+    "questions": [
+      {
+        "id": "q1",
+        "category": "hr",
+        "question": "Tell me about yourself, Jane — and why you are interested in the Frontend Developer position at Beta Studio (demo).",
+        "rationale": "Classic opening question, tailored to the target role (“Frontend Developer”) at Beta Studio (demo).",
+        "evidence": {
+          "job": "Target role: Frontend Developer"
+        }
+      },
+      {
+        "id": "q2",
+        "category": "hr",
+        "question": "What appeals to you most about this Frontend Developer role, and what do you know about Beta Studio (demo)",
+        "rationale": "Interviewers check motivation and company research early. Connect your answer to concrete requirements in the posting.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q3",
+        "category": "hr",
+        "question": "Where do you see yourself professionally in the next 2–3 years, and how does this role fit that path?",
+        "rationale": "Tests ambition realism and retention risk for this specific position.",
+        "evidence": {}
+      },
+      {
+        "id": "q4",
+        "category": "technical",
+        "question": "You list TypeScript on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions TypeScript, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "TypeScript"
+        }
+      },
+      {
+        "id": "q5",
+        "category": "technical",
+        "question": "You list React on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions React, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Develop responsive web applications using React and TypeScript",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q6",
+        "category": "technical",
+        "question": "You list CSS on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions CSS, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "job": "Experience with React, TypeScript and CSS",
+          "skill": "CSS"
+        }
+      },
+      {
+        "id": "q7",
+        "category": "technical",
+        "question": "You list REST APIs on your CV — walk me through the most significant work you have done with it. What was hard, and what did you learn?",
+        "rationale": "Your CV mentions REST APIs, which the job description requires. Expect depth questions, not just definitions.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "REST APIs"
+        }
+      },
+      {
+        "id": "q8",
+        "category": "technical",
+        "question": "This posting lists Testing as a requirement, but it is not mentioned in your CV. How would you approach a first real task using Testing, and how are you closing that gap?",
+        "rationale": "Testing is a mandatory requirement in the job description (“Write unit testing and perform code reviews”) and does not appear in your CV. Prepare an honest, concrete plan — do not claim experience you do not have.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews",
+          "skill": "Testing"
+        }
+      },
+      {
+        "id": "q9",
+        "category": "behavioral",
+        "question": "Give an example of a time you had to explain a complex technical idea to a non-technical audience. How did you adapt?",
+        "rationale": "Communication is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Strong communication and teamwork skills",
+          "skill": "Communication"
+        }
+      },
+      {
+        "id": "q10",
+        "category": "behavioral",
+        "question": "Describe a time you had to work closely with others to deliver something difficult. What was your role, and what was the outcome?",
+        "rationale": "Teamwork is required by the posting but is not mentioned in your CV. Prepare a genuine example from projects, studies, or volunteering — or acknowledge the gap and how you are developing it.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers",
+          "skill": "Teamwork"
+        }
+      },
+      {
+        "id": "q11",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: TypeScript, React, REST APIs). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "skill": "TypeScript, React, REST APIs"
+        }
+      },
+      {
+        "id": "q12",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React, CSS). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "skill": "React, CSS"
+        }
+      },
+      {
+        "id": "q13",
+        "category": "projects",
+        "question": "Walk me through this experience from your CV: “Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.” — what was the goal, your personal contribution, and the measurable result?",
+        "rationale": "This line from your CV is directly relevant evidence (skills: React). Interviewers will probe your actual contribution.",
+        "evidence": {
+          "cv": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "skill": "React"
+        }
+      },
+      {
+        "id": "q14",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Develop responsive web applications using React and TypeScript”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Develop responsive web applications using React and TypeScript"
+        }
+      },
+      {
+        "id": "q15",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Integrate REST APIs and collaborate with backend engineers”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      },
+      {
+        "id": "q16",
+        "category": "role",
+        "question": "The posting mentions this responsibility: “Write unit testing and perform code reviews”. How does your experience prepare you for it?",
+        "rationale": "Recruiters/hiring managers connect your background to the actual duties listed in the job description.",
+        "evidence": {
+          "job": "Write unit testing and perform code reviews"
+        }
+      },
+      {
+        "id": "q17",
+        "category": "role",
+        "question": "This role asks for about 3+ years of experience. How would you summarize the experience you bring that is closest to that expectation?",
+        "rationale": "The job description explicitly mentions 3 years of experience. Answer from your CV timeline — do not inflate it.",
+        "evidence": {
+          "job": "Experience requirement: 3+ years"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": []
+  },
+  {
+    "id": "55aefc66-e06f-4d17-8ae9-9f624e5eb94b",
+    "status": "in_progress",
+    "createdAt": "2026-12-27T11:55:49.058Z",
+    "finishedAt": null,
+    "restartCount": 0,
+    "questions": [
+      {
+        "id": "t1",
+        "category": "technical",
+        "question": "Walk me through your GraphQL experience.",
+        "rationale": "gap",
+        "evidence": {
+          "skill": "GraphQL"
+        }
+      }
+    ],
+    "jobAnalysis": {
+      "title": "Frontend Developer",
+      "company": "Beta Studio (demo)",
+      "responsibilities": [
+        "Develop responsive web applications using React and TypeScript",
+        "Integrate REST APIs and collaborate with backend engineers",
+        "Write unit testing and perform code reviews"
+      ],
+      "technicalSkills": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "evidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "evidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "softSkills": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "evidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "type": "education",
+          "text": "Bachelor degree in Computer Science or related field",
+          "evidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "yearsRequired": 3,
+      "characterCount": 564,
+      "wordCount": 86
+    },
+    "matching": {
+      "candidateName": "Jane Doe",
+      "scorePercent": 47,
+      "summary": {
+        "totalRequirements": 10,
+        "matched": 4,
+        "missing": 6,
+        "mandatoryMatched": 4,
+        "mandatoryTotal": 7
+      },
+      "technical": [
+        {
+          "name": "TypeScript",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "React",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Develop responsive web applications using React and TypeScript"
+        },
+        {
+          "name": "Vue.js",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Vue.js experience”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Vue.js experience"
+        },
+        {
+          "name": "CSS",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.”",
+          "cvEvidence": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "jobEvidence": "Experience with React, TypeScript and CSS"
+        },
+        {
+          "name": "REST APIs",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "matched",
+          "explanation": "Mentioned in your CV: “Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.”",
+          "cvEvidence": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        },
+        {
+          "name": "GraphQL",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Agile",
+          "category": "technical",
+          "level": "optional",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Knowledge of GraphQL and Agile/Scrum”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Knowledge of GraphQL and Agile/Scrum"
+        },
+        {
+          "name": "Testing",
+          "category": "technical",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Write unit testing and perform code reviews”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Write unit testing and perform code reviews"
+        }
+      ],
+      "soft": [
+        {
+          "name": "Communication",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Strong communication and teamwork skills”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Strong communication and teamwork skills"
+        },
+        {
+          "name": "Teamwork",
+          "category": "soft",
+          "level": "mandatory",
+          "status": "missing",
+          "explanation": "Not mentioned in your CV — the job description asks for it (“Integrate REST APIs and collaborate with backend engineers”). This does not prove you lack it; it only means the CV does not show it.",
+          "cvEvidence": null,
+          "jobEvidence": "Integrate REST APIs and collaborate with backend engineers"
+        }
+      ],
+      "qualifications": [
+        {
+          "requirement": "Bachelor degree in Computer Science or related field",
+          "type": "education",
+          "status": "mentioned",
+          "explanation": "Your CV mentions: “Education: BSc Computer Science, State University, 2021.”",
+          "cvEvidence": "Education: BSc Computer Science, State University, 2021.",
+          "jobEvidence": "Bachelor degree in Computer Science or related field"
+        }
+      ],
+      "educationEvidence": [
+        "Education: BSc Computer Science, State University, 2021."
+      ],
+      "relevantExperience": [
+        {
+          "text": "Experience: 3 years React and TypeScript at Acme Corp. Built responsive web apps with REST APIs.",
+          "relatedSkills": [
+            "TypeScript",
+            "React",
+            "REST APIs"
+          ]
+        },
+        {
+          "text": "Skills: React, Vite, CSS, Git, Docker. Led a team of two interns and mentored juniors.",
+          "relatedSkills": [
+            "React",
+            "CSS"
+          ]
+        },
+        {
+          "text": "Project: Built an interview preparation platform using React, Node.js and PostgreSQL, improving user retention by 20%.",
+          "relatedSkills": [
+            "React"
+          ]
+        }
+      ],
+      "yearsRequired": 3
+    },
+    "answers": [
+      {
+        "questionId": "t1",
+        "answer": "I have 5 years of experience with GraphQL and I used GraphQL every day in production.",
+        "evaluation": {
+          "overallScore": 51,
+          "band": "Developing",
+          "disclaimer": "Indicative rehearsal score derived only from text signals in this answer (overlap, structure, elements present). It is NOT an objective measure of employability or real competence.",
+          "criteria": {
+            "relevance": {
+              "score": 100,
+              "explanation": "Overlap with the question's key terms: 67% of distinct question terms appear in your answer (16 words)."
+            },
+            "clarity": {
+              "score": 25,
+              "explanation": "1 sentence(s), average 16 words each, 0 structure connector(s) (first/then/because…). Shorter sentences + signposts usually read clearer."
+            },
+            "completeness": {
+              "score": 35,
+              "explanation": "Length/depth signal: 16 words."
+            },
+            "technicalAccuracy": {
+              "score": 40,
+              "explanation": "Technical terms aligned with the question/your CV: GraphQL."
+            },
+            "examples": {
+              "score": 32,
+              "explanation": "1 concrete number(s), 0 past-tense action verb(s), no explicit example marker."
+            },
+            "alignment": {
+              "score": 43,
+              "explanation": "Your answer mentions GraphQL of the 10 skills detected in the job description (TypeScript, React, Vue.js, CSS, REST APIs, GraphQL…)."
+            }
+          },
+          "strengths": [
+            "Directly addresses the question being asked."
+          ],
+          "weaknesses": [
+            "The answer is hard to follow structurally.",
+            "The answer is too thin — key elements are missing.",
+            "You claim experience with GraphQL, but your CV does not mention it — interviewers verify CV claims.",
+            "Claims are generic — no concrete example, action, or result is given.",
+            "The answer does not connect to the job's stated requirements."
+          ],
+          "suggestions": [
+            "Use signposts — “First…, then…, finally…” — and one idea per sentence.",
+            "Develop the answer: add context, what YOU did, and the outcome.",
+            "For GraphQL: be honest about your current level and describe how you are learning it, rather than claiming experience.",
+            "Anchor the answer in ONE real example: what you did (action verb) and a measurable/verifiable outcome if you have one.",
+            "Tie your example back to the job: “…which is exactly what this role needs when …”."
+          ],
+          "improvedExample": "Suggested stronger structure for YOUR answer — placeholders [...] must be filled with your own real facts; nothing below invents experience for you:\n1. Direct answer about GraphQL: “I have 5 years of experience with GraphQL and I used GraphQL every day in production.”\n2. How you applied it in practice: [one real task/project from YOUR experience — if you have not used it yet, say so honestly and describe how you are learning it]\n3. Outcome/limits: [add the result or what you would do differently]",
+          "followUp": "Can you be more specific about GraphQL? Which tool or method did you use, on what task, and how did you verify the result?"
+        },
+        "followUp": {
+          "question": "Can you be more specific about GraphQL? Which tool or method did you use, on what task, and how did you verify the result?"
+        },
+        "followUpAnswer": null,
+        "followUpEvaluation": null,
+        "answeredAt": "2026-12-27T11:55:49.068Z"
+      }
+    ]
+  }
+]

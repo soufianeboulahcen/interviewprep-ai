@@ -1,0 +1,26 @@
+Développeur / Développeuse Frontend (Confirmé) — Studio Atlas (entreprise fictive)
+
+À propos
+Studio Atlas recherche un développeur frontend confirmé pour rejoindre
+son équipe produit (8 personnes) et construire la nouvelle version de sa
+plateforme de réservation en ligne, utilisée par plusieurs milliers
+d'utilisateurs chaque jour.
+
+Responsabilités
+- Développer des interfaces web responsive en React et TypeScript
+- Intégrer les API REST du backend et travailler avec les designers (Figma)
+- Garantir l'accessibilité (RGAA) et la performance des pages
+- Écrire des tests unitaires et participer aux revues de code
+- Contribuer à la démarche qualité (revue, tests, CI)
+
+Qualités requises
+- Expérience confirmée avec React, TypeScript, HTML et CSS (3 ans et plus)
+- Bonne connaissance des API REST et de Git
+- Esprit d'équipe, rigueur et sens du détail
+- Diplôme Bac+3 minimum en informatique ou équivalent
+
+Atouts appréciés
+- Expérience en accessibilité RGAA
+- Connaissance de Vitest / Testing Library
+- Pratique des méthodes Agile / Scrum
+- Sensibilité aux performances web (Core Web Vitals)

@@ -1,0 +1,16 @@
+SAMPLE DEMO DATA — synthetic job posting for trying InterviewPrep AI. Not a real company or real vacancy.
+
+Frontend Developer at Beta Studio (demo posting)
+We are hiring a Frontend Developer to join our product team.
+Responsibilities:
+- Develop responsive web applications using React and TypeScript
+- Integrate REST APIs and collaborate with backend engineers
+- Write unit testing and perform code reviews
+Required qualifications:
+- Experience with React, TypeScript and CSS
+- Strong communication and teamwork skills
+- Bachelor degree in Computer Science or related field
+- 3+ years of experience
+Nice to have:
+- Vue.js experience
+- Knowledge of GraphQL and Agile/Scrum

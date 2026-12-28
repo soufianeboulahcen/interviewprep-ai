@@ -1,0 +1,141 @@
+[
+  {
+    "id": "e8136166-c206-4bb9-8f9c-78c5525c32ad",
+    "title": "New conversation",
+    "createdAt": "2026-12-25T10:32:56.527Z",
+    "updatedAt": "2026-12-28T17:21:03.821Z",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi! I'm your InterviewPrep AI Assistant. I can explain your CV and the job description you saved, walk through your matching results, help you prepare for HR/technical/behavioral questions, and explain your mock-interview evaluations. Ask me anything — or start by uploading a CV and a job description if you haven't yet.",
+        "ts": "2026-12-25T10:32:56.527Z"
+      },
+      {
+        "role": "user",
+        "content": "hey",
+        "ts": "2026-12-27T12:15:36.428Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Bonjour !  \nComment puis-je vous aider aujourd’hui ? Vous avez besoin d’un aperçu de votre CV, d’une analyse de correspondance avec un poste, de conseils pour une préparation d’entretien, ou d’une explication de vos évaluations précédentes ? N’hésitez pas à préciser votre demande.",
+        "ts": "2026-12-27T12:15:37.467Z"
+      },
+      {
+        "role": "user",
+        "content": "Compare mon CV avec la fiche de poste : quelles exigences correspondent précisément, quels écarts existent, et quelles actions concrètes puis-je mener pour réduire ces écarts ?",
+        "ts": "2026-12-28T14:25:13.141Z"
+      },
+      {
+        "role": "assistant",
+        "content": "FAITS  \n- Vous avez fourni votre CV détaillé, mais aucune fiche de poste n’a été fournie.  \n- Sans description de poste, il est impossible de faire une comparaison précise des exigences et de vos compétences.\n\nRECOMMANDATIONS  \n- Rassemblez la fiche de poste (ou le descriptif d’emploi) du poste qui vous intéresse.  \n- Une fois la fiche disponible, je pourrai :  \n  1. Extraire les compétences techniques, les expériences et les qualifications requises.  \n  2. Comparer ces exigences avec les éléments de votre CV (formations, projets, certifications, expériences professionnelles).  \n  3. Identifier les écarts : compétences manquantes, expériences non alignées, niveaux de maîtrise.  \n  4. Proposer des actions concrètes : formations ciblées, projets personnels, certifications supplémentaires, mise à jour de votre CV pour mettre en avant les points pertinents, etc.  \n\nN’hésitez pas à me transmettre la fiche de poste dès que vous l’avez, et je vous aiderai à analyser les correspondances et à préparer votre candidature.",
+        "ts": "2026-12-28T14:25:14.327Z"
+      },
+      {
+        "role": "user",
+        "content": "Anlyse cv",
+        "ts": "2026-12-28T14:36:38.211Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Analyse de votre CV\n\nPoints forts (FACTS)\n- Master en Intelligence Artificielle et Applications (2025‑2026) avec spécialisation en visualisation de données.\n- Formation Full‑Stack Web Development (Web4Jobs, 2025‑2026) et projets concrets en analyse de données, visualisation et bases de données relationnelles.\n- Expérience freelance en développement web (HTML, CSS, JavaScript, Bootstrap, PHP, MySQL) depuis 2026.\n- Projets de fin d’études : génération intelligente de langue des signes marocaine et chatbot intelligent basé sur Deep Learning.\n- Certifications multiples en Data Science, Data Analysis, Data Visualization, Back‑End Development, APIs, MongoDB, etc.\n- Langues : arabe, amazigh (natives) ; français, anglais, allemand (niveau B1).\n- Licence en Mathématiques et Informatique (SMIA) et baccalauréat scientifique.\n\nAxes à travailler (FACTS)\n- Pas de mention d’expérience en gestion de projet digital ou d’utilisation d’outils Agile/Scrum (Jira, Notion).\n- Absence d’indicateurs de reporting, de gestion de budget ou de planning dans les expériences décrites.\n- Peu de détails sur la coordination d’équipes (design, développement, parties prenantes métier).\n- Niveau B1 en français et en anglais, alors que certains postes exigent un niveau plus avancé pour la communication claire et l’orientation résultat.\n- Pas de mention de compétences UX/UI, même si vous avez une expérience technique web.\n\nRecommandations concrètes (RECOMMENDATIONS)\n1. Renforcer vos compétences en gestion de projet  \n   - Suivre une formation certifiée Agile/Scrum (ex. Scrum Master ou Product Owner).  \n   - Réaliser un projet personnel où vous pilotez toutes les phases : cadrage, planning, risques, recette, et documenter le processus (ex. tableau Kanban, rapports d’avancement).  \n2. Mettre en avant votre coordination d’équipes  \n   - Ajouter dans votre CV des exemples où vous avez animé des ateliers produit ou coordonné des équipes (design, dev, métier).  \n   - Mentionner les outils utilisés (Jira, Notion, Trello).  \n3. Améliorer votre niveau de langue  \n   - Suivre un cours intensif de français/anglais pour atteindre B2, surtout pour la communication écrite et orale.  \n4. Ajouter une section UX/UI  \n   - Même si vous n’avez pas de projet dédié, vous pouvez inclure des compétences en design d’interfaces, tests utilisateurs ou prototypage (ex. Figma, Adobe XD).  \n5. Documenter vos résultats  \n   - Pour chaque projet, préciser les métriques obtenues (ex. amélioration de 30 % du temps de chargement, réduction de 25 % des tickets de support).  \n6. Actualiser votre CV  \n   - Structurer le CV en sections claires (Objectif, Expérience, Projets, Formation, Certifications, Compétences techniques, Langues).  \n   - Utiliser des verbes d’action et quantifier les réalisations.  \n7. Préparer des réponses STAR  \n   - Pour chaque compétence clé (gestion de projet, communication, coordination), préparez des anecdotes structurées Situation‑Tâche‑Action‑Résultat.\n\nEn appliquant ces actions, vous réduirez les écarts entre votre profil actuel et les exigences typiques d’un poste de chef de projet digital, tout en valorisant votre solide base technique et vos projets de recherche.",
+        "ts": "2026-12-28T14:36:39.646Z"
+      },
+      {
+        "role": "user",
+        "content": "Quels sont les points forts principaux de mon CV et mes compétences techniques clés ?",
+        "ts": "2026-12-28T14:38:56.877Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Points forts principaux de votre CV (FACTS)  \n- Master en Intelligence Artificielle et Applications (2025‑2026) avec spécialisation en visualisation de données.  \n- Formation Full‑Stack Web Development (Web4Jobs, 2025‑2026) et projets concrets en analyse de données, visualisation et bases de données relationnelles.  \n- Expérience freelance en développement web (HTML, CSS, JavaScript, Bootstrap, PHP, MySQL) depuis 2026.  \n- Projets de fin d’études : génération intelligente de langue des signes marocaine et chatbot intelligent basé sur Deep Learning.  \n- Certifications multiples en Data Science, Data Analysis, Data Visualization, Back‑End Development, APIs, MongoDB, etc.  \n- Licence en Mathématiques et Informatique (SMIA) et baccalauréat scientifique.  \n- Langues : arabe, amazigh (natives) ; français, anglais, allemand (niveau B1).  \n- Licence en Mathématiques et Informatique (SMIA) et baccalauréat scientifique.\n\nCompétences techniques clés (FACTS)  \n- Langages de programmation : Python (Data Analysis, Deep Learning), JavaScript, HTML, CSS, PHP.  \n- Frameworks et bibliothèques : Bootstrap, MySQL, MongoDB, APIs (Back‑End).  \n- Outils de visualisation : Data Visualization (certification Web4Jobs).  \n- Bases de données : MySQL (relationnelle), MongoDB (NoSQL).  \n- Certifications en Data Science, Data Analysis, Data Visualization, Back‑End Development, APIs, MongoDB.  \n- Connaissances en IA : modèles de Deep Learning, génération de langue des signes, chatbot intelligent.  \n- Expérience en développement web full‑stack et en projets de data analytics.  \n\nCes points forts montrent une solide combinaison de compétences en IA, en développement web full‑stack et en visualisation de données, soutenue par des certifications et des projets concrets.",
+        "ts": "2026-12-28T14:38:57.676Z"
+      },
+      {
+        "role": "user",
+        "content": "Si tu étais un recruteur, quelle première impression te donne mon CV en 10 secondes ?",
+        "ts": "2026-12-28T14:39:25.782Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Première impression (10 s)  \n- Vous êtes un profil très technique : Master en IA, formation full‑stack, projets de data + chatbot, et plusieurs certifications.  \n- Vous avez déjà une expérience freelance et des projets de fin d’études démontrant votre capacité à livrer des solutions concrètes.  \n- Cependant, rien ne ressort immédiatement sur la gestion de projet, les outils Agile ou la coordination d’équipes, ce qui peut laisser un recruteur se demander comment vous vous positionneriez en tant que chef de projet digital.  \n\nPoints forts rapides  \n- Master IA + spécialisation visuelle.  \n- Formation full‑stack et projets concrets (langue des signes, chatbot).  \n- Certifications multiples en data, back‑end et bases de données.  \n\nAxes d’amélioration immédiats  \n- Mettre en avant toute expérience de pilotage de projet, même courte, dans votre CV (ex. coordination d’un projet freelance).  \n- Ajouter un paragraphe sur votre maîtrise d’outils Agile (Jira, Notion) ou mentionner une certification Scrum.  \n- Inclure des indicateurs de résultat (ex. amélioration de X % de performance, réduction de Y % de tickets).  \n\nEn bref, votre CV donne l’impression d’un développeur IA très compétent, mais il gagnerait à souligner davantage votre capacité à gérer et coordonner des projets digitaux.",
+        "ts": "2026-12-28T14:39:26.568Z"
+      },
+      {
+        "role": "user",
+        "content": "Est-ce que mon profil correspond à la fiche de poste ? Quelles compétences me manquent ?",
+        "ts": "2026-12-28T14:39:58.211Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Correspondance entre votre profil et la fiche de poste\n\n| Exigence du poste | Présence dans votre CV | Commentaire |\n|-------------------|------------------------|-------------|\n| Gestion de projet digital (4 ans d’expérience) | Non mentionnée | Vous avez des expériences de projet, mais aucune description de pilotage d’équipe, de budget ou de planning. |\n| Méthodes Agile / Scrum | Mention « Agile » dans le score de correspondance | Pas de détail sur votre rôle (Scrum Master, Product Owner) ni sur l’utilisation d’outils comme Jira ou Notion. |\n| Outils Jira, Notion | Non mentionnés | Aucun projet ne précise l’usage de ces plateformes. |\n| Indicateurs, reporting, suivi de budget | Non mentionnés | Aucune trace de reporting de KPI, de suivi budgétaire ou de gestion des risques. |\n| Communication claire, orientation résultat | Mention « Communication » dans le score | Vous avez des compétences de communication, mais le CV ne donne pas d’exemple concret de résultats obtenus grâce à cette communication. |\n| Connaissance technique web | Oui | Vous maîtrisez HTML, CSS, JavaScript, PHP, MySQL, MongoDB, etc. |\n| UX / UI | Non mentionné | Aucun projet ou certification UX/UI n’est listé. |\n\nCompétences manquantes ou à renforcer\n\n1. Gestion de projet  \n   - Expérience de pilotage d’équipe (design, dev, métier).  \n   - Gestion de budget, planning, risques, recette.  \n\n2. Méthodologies Agile/Scrum  \n   - Rôle précis (Scrum Master, Product Owner).  \n   - Utilisation d’outils (Jira, Notion, Trello).  \n\n3. Reporting et indicateurs  \n   - Mise en place de KPI, tableaux de bord, rapports d’avancement.  \n\n4. UX / UI  \n   - Connaissance des principes UX, tests utilisateurs, prototypage (Figma, Adobe XD).  \n\n5. Niveau de langue  \n   - Améliorer le niveau français et anglais (B2 ou supérieur) pour la communication claire et l’orientation résultat.  \n\nActions concrètes pour réduire ces écarts\n\n- Formation Agile : Suivre une certification Scrum Master ou Product Owner (par exemple Scrum.org ou PMI).  \n- Projet pilote : Concevoir un petit projet interne où vous jouez le rôle de chef de projet : définir le périmètre, créer un backlog, planifier dans Jira, organiser des sprints, produire un rapport de sprint. Documentez chaque étape.  \n- Reporting : Ajoutez à votre CV un exemple de tableau de bord ou de KPI que vous avez créé (ex. suivi de la performance d’une application).  \n- UX : Suivre un cours court (ex. Coursera “UX Design Fundamentals”) et appliquer les principes sur un projet existant (par ex. votre site freelance).  \n- Langues : Prendre un cours intensif de français/anglais (B2) et pratiquer la rédaction de rapports et la prise de parole en public.  \n- Mise à jour du CV :  \n  - Ajoutez une section « Compétences en gestion de projet » (Agile, Scrum, Jira, Notion, reporting).  \n  - Incluez un projet où vous avez piloté une équipe ou coordonné des parties prenantes.  \n  - Quantifiez les résultats (ex. réduction de 20 % des délais, amélioration de 30 % de la satisfaction client).  \n\nEn suivant ces étapes, votre profil sera aligné sur les exigences du poste de Chef de Projet Digital et vous présenterez un candidat complet, à la fois technique et gestionnaire.",
+        "ts": "2026-12-28T14:40:00.706Z"
+      },
+      {
+        "role": "user",
+        "content": "Quels mots-clés de l'offre d'emploi dois-je absolument ajouter dans mon CV ?",
+        "ts": "2026-12-28T14:40:32.553Z"
+      },
+      {
+        "role": "assistant",
+        "content": "FACTS  \n- La fiche de poste met en avant les éléments suivants :  \n  • Chef de Projet Digital  \n  • Pilotage de projets digitaux (cadrage à la recette)  \n  • Gestion de budget, planning et risques  \n  • Animation d’ateliers produit, élaboration de roadmap, rituels Agile/Scrum  \n  • Coordination design, développement et parties prenantes métier  \n  • Maîtrise des outils Jira et Notion  \n  • Indicateurs et reporting  \n  • Communication claire et orientation résultat  \n  • Atouts : connaissance technique web, UX  \n\nRECOMMANDATIONS (mots‑clés à ajouter dans votre CV)  \n- Chef de Projet Digital  \n- Pilotage de projets digitaux  \n- Gestion de budget, planning, risques  \n- Animation d’ateliers produit, roadmap  \n- Méthodes Agile / Scrum  \n- Coordination design, développement, parties prenantes métier  \n- Jira, Notion  \n- Indicateurs, reporting, KPI  \n- Communication claire, orientation résultat  \n- Connaissance technique web  \n- UX (expérience utilisateur)  \n\nEn intégrant ces mots‑clés, votre CV sera plus facilement détecté par les systèmes ATS et reflétera les exigences clés de l’offre.",
+        "ts": "2026-12-28T14:40:33.792Z"
+      },
+      {
+        "role": "user",
+        "content": "hey",
+        "ts": "2026-12-28T17:20:31.028Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Bonjour !  \nComment puis‑je vous aider aujourd’hui ?",
+        "ts": "2026-12-28T17:20:32.094Z"
+      },
+      {
+        "role": "user",
+        "content": "Compare mon CV avec la fiche de poste : quelles exigences correspondent précisément, quels écarts existent, et quelles actions concrètes puis-je mener pour réduire ces écarts ?",
+        "ts": "2026-12-28T17:21:01.464Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Faits issus de votre CV  \n- Master en Intelligence Artificielle et Applications (2025‑2026) avec spécialisation en visualisation de données.  \n- Formation Full‑Stack Web Development (Web4Jobs, 2025‑2026) et projets concrets en analyse de données, visualisation et bases de données relationnelles.  \n- Expérience freelance en développement web (HTML, CSS, JavaScript, Bootstrap, PHP, MySQL) depuis 2026.  \n- Projets de fin d’études : génération intelligente de langue des signes marocaine et chatbot intelligent basé sur Deep Learning.  \n- Certifications multiples en Data Science, Data Analysis, Data Visualization, Back‑End Development, APIs, MongoDB, etc.  \n- Licence en Mathématiques et Informatique (SMIA) et baccalauréat scientifique.  \n- Langues : arabe, amazigh (natives) ; français, anglais, allemand (niveau B1).  \n\nÉtat actuel  \n- Vous possédez une solide expertise technique (IA, full‑stack, data visualisation, bases de données).  \n- Vous avez des projets concrets et des certifications qui attestent de vos compétences.  \n\nÉcarts par rapport à un poste de Chef de Projet Digital (exemple typique)  \n1. Gestion de projet  \n   - Pas de mention d’expérience en pilotage d’équipes, de gestion de budget, de planning ou de risques.  \n2. Méthodes Agile/Scrum  \n   - Aucun rôle explicite (Scrum Master, Product Owner) ni utilisation d’outils comme Jira ou Notion.  \n3. Reporting et indicateurs  \n   - Aucune trace de mise en place de KPI, de tableaux de bord ou de rapports d’avancement.  \n4. Coordination des parties prenantes  \n   - Pas d’exemple d’animation d’ateliers produit ou de coordination entre design, développement et métier.  \n5. Compétences UX/UI  \n   - Aucun projet ou certification UX/UI mentionné.  \n6. Niveau de langue  \n   - Français et anglais B1, alors que certains postes exigent un niveau B2 ou supérieur pour la communication claire et l’orientation résultat.  \n\nActions concrètes pour réduire ces écarts  \n\n1. Renforcer votre expérience en gestion de projet  \n   - Identifiez un projet freelance ou personnel où vous avez pu piloter toutes les phases (cadrage, planning, risques, recette).  \n   - Documentez votre rôle : création de backlog, estimation de tâches, suivi d’avancement, reporting aux parties prenantes.  \n   - Ajoutez ce projet à votre CV sous une section « Expérience de projet » avec des verbes d’action et des résultats quantifiables.  \n\n2. Acquérir une certification Agile  \n   - Suivez une formation certifiée Scrum Master ou Product Owner (Scrum.org, PMI).  \n   - Mentionnez la certification dans votre CV et décrivez brièvement un sprint que vous avez animé.  \n\n3. Mettre en place un reporting  \n   - Créez un tableau de bord simple (ex. Google Data Studio ou Power BI) pour suivre les KPI d’un projet web.  \n   - Ajoutez une description de ce reporting dans votre CV (ex. « Conception d’un tableau de bord KPI pour suivre la performance d’une application web, réduisant les tickets de support de 20 % »).  \n\n4. Développer vos compétences UX/UI  \n   - Suivez un cours court (Coursera, Udemy) sur les principes UX et le prototypage (Figma, Adobe XD).  \n   - Appliquez ces principes à un projet existant (ex. votre site freelance) et notez les améliorations d’expérience utilisateur.  \n\n5. Améliorer votre niveau de langue  \n   - Inscrivez-vous à un cours intensif de français et d’anglais (niveau B2).  \n   - Pratiquez la rédaction de rapports et la prise de parole en public (ex. présentations de projets).  \n\n6. Actualiser votre CV  \n   - Ajoutez une section « Compétences en gestion de projet » avec les mots‑clés : Agile, Scrum, Jira, Notion, gestion de budget, reporting, coordination d’équipes.  \n   - Quantifiez vos réalisations (ex. « Réduction de 30 % des délais de livraison grâce à une planification Agile »).  \n   - Mettez en avant votre expérience de coordination d’ateliers produit et de collaboration inter‑fonctionnelle.  \n\nEn suivant ces étapes, vous alignerez votre profil sur les exigences typiques d’un poste de Chef de Projet Digital, tout en conservant votre solide base technique et vos projets de recherche.",
+        "ts": "2026-12-28T17:21:03.821Z"
+      }
+    ]
+  },
+  {
+    "id": "620b7931-209a-4745-aaee-a4278290d124",
+    "title": "New conversation",
+    "createdAt": "2026-12-25T10:34:16.910Z",
+    "updatedAt": "2026-12-25T10:34:16.910Z",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi! I'm your InterviewPrep AI Assistant. I can explain your CV and the job description you saved, walk through your matching results, help you prepare for HR/technical/behavioral questions, and explain your mock-interview evaluations. Ask me anything — or start by uploading a CV and a job description if you haven't yet.",
+        "ts": "2026-12-25T10:34:16.910Z"
+      }
+    ]
+  },
+  {
+    "id": "c6c5c890-e3cb-4e57-8001-c5176736f10f",
+    "title": "Test configuration API",
+    "createdAt": "2026-12-25T11:05:58.622Z",
+    "updatedAt": "2026-12-25T11:06:17.755Z",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi! I'm your InterviewPrep AI Assistant. I can explain your CV and the job description you saved, walk through your matching results, help you prepare for HR/technical/behavioral questions, and explain your mock-interview evaluations. Ask me anything — or start by uploading a CV and a job description if you haven't yet.",
+        "ts": "2026-12-25T11:05:58.622Z"
+      },
+      {
+        "role": "user",
+        "content": "Bonjour, ceci est un test de configuration. Réponds en une courte phrase confirmant que tu fonctionnes.",
+        "ts": "2026-12-25T11:05:58.633Z"
+      },
+      {
+        "role": "user",
+        "content": "Test rapide : réponds en une courte phrase pour confirmer que tu es bien en ligne.",
+        "ts": "2026-12-25T11:06:17.755Z"
+      }
+    ]
+  }
+]
