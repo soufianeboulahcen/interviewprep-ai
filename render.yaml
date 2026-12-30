@@ -8,17 +8,10 @@ services:
     envVars:
       - key: PORT
         value: 4001
-      - key: FRONTEND_ORIGIN
-        sync: false
-      - key: GROQ_API_KEY
-        sync: false
       - key: GROQ_MODEL
         value: openai/gpt-oss-20b
-      - key: INTERVIEW_DATA_DIR
-        value: ./data
-      - key: SESSION_DB_PATH
-        value: ./data/sessions.sqlite
+      - key: FRONTEND_ORIGIN
+        value: http://localhost:5174
+      - key: GROQ_API_KEY
+        sync: false
     healthCheckPath: /api/health
-    disk:
-      name: sqlite-data
-      mountPath: /opt/render/project/src/backend/data
