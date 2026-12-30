@@ -102,7 +102,7 @@ export default function InsightsPage({ onNavigate }) {
           {scored.length >= 2 ? (
             chronological.filter((s) => s.summary?.overallIndicativeScore != null).map((s) => (
               <div key={s.id} className="session-rowitem">
-                <span style={{ minWidth: 150 }}>{new Date(s.createdAt).toLocaleDateString(lang)} · {s.title || s.poste || t("ins.sessionFallback")}</span>
+                <span className="trend-label">{new Date(s.createdAt).toLocaleDateString(lang)} · {s.title || s.poste || t("ins.sessionFallback")}</span>
                 <span className="trend-bar" aria-hidden="true"><div style={{ width: `${s.summary.overallIndicativeScore}%` }} /></span>
                 <strong>{s.summary.overallIndicativeScore}/100</strong>
               </div>

@@ -245,7 +245,7 @@ export default function ResultsPage({ onNavigate }) {
             <Icon name="trash" size={18} />
           </button>
           {deleteConfirm && (
-            <div className="export-dropdown" style={{ minWidth: "220px" }}>
+            <div className="export-dropdown">
               <div style={{ padding: "10px 12px", fontSize: ".9rem", color: "var(--ink)" }}>
                 {t("res.deleteConfirm")}
               </div>
