@@ -1,0 +1,41 @@
+# ===== Docker Compose AI Interview Prep =====
+# Lancement complet : backend (port 4001) + frontend (port 5174)
+# - Volume persistant pour le SQLite (./backend/data)
+# - Chargement des .env respectant .gitignore
+# - Healthcheck sur /api/health
+
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ai-interview-backend
+    restart: unless-stopped
+    ports:
+      - "4001:4001"
+    env_file:
+      - backend/.env
+    volumes:
+      - ./backend/data:/app/data  # persistance SQLite
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:4001/api/health"]
+      interval: 30s
+      timeout: 3s
+      start_period: 10s
+      retries: 3
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: ai-interview-frontend
+    restart: unless-stopped
+    ports:
+      - "5174:80"  # hôte:5174 -> conteneur 80 (nginx)
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      - VITE_API_BASE_URL=http://backend:4001  # accès interne Docker au backend

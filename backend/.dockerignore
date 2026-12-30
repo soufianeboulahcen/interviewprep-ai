@@ -1,0 +1,14 @@
+# Docker ignore for backend
+node_modules/
+dist/
+build/
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.local
+.env.development
+.env.production
+.vscode/
+*.log
+.DS_Store

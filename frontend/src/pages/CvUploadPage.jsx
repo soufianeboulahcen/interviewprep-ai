@@ -350,6 +350,8 @@ export default function CvUploadPage({ onExtracted, initialResult }) {
                     <button className="btn secondary" onClick={downloadTxt}>{t("cv.downloadTxt")}</button>
                   </div>
                 )}
+                </>
+              ) : null}
 </section>
 
           {/* Carte 2 : Résultats de l'analyse & Profil extrait */}
