@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:4001";
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://localhost:4001").replace(/\/+$/, "");
 
 async function parseJson(res) {
   const data = await res.json().catch(() => ({}));

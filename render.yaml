@@ -14,4 +14,8 @@ services:
         value: http://localhost:5174
       - key: GROQ_API_KEY
         sync: false
+      - key: INTERVIEW_DATA_DIR
+        value: ./data
+      - key: SESSION_DB_PATH
+        value: ./data/sessions.sqlite
     healthCheckPath: /api/health

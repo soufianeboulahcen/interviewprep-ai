@@ -15,15 +15,32 @@
 // INTERVIEW_DATA_DIR permet aux tests d'isoler la base dans un dossier tmp.
 
 import { DatabaseSync } from "node:sqlite";
-import { existsSync, mkdirSync, readFileSync } from "node:fs";
+import { accessSync, constants, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { dirname, join } from "node:path";
+import { dirname, isAbsolute, join, resolve } from "node:path";
 import { randomUUID } from "node:crypto";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = process.env.INTERVIEW_DATA_DIR || join(here, "..", "..", "data");
-mkdirSync(DATA_DIR, { recursive: true });
-const DB_FILE = process.env.SESSION_DB_PATH || join(DATA_DIR, "interviewprep.sqlite");
+
+// Résout un chemin relatif par rapport au cwd (racine backend/ en prod Render/Docker,
+// jamais par rapport à un chemin absolu codé en dur).
+function resolvePath(p) {
+  return isAbsolute(p) ? p : resolve(process.cwd(), p);
+}
+
+const DATA_DIR = resolvePath(process.env.INTERVIEW_DATA_DIR || join(here, "..", "..", "data"));
+let DB_FILE = resolvePath(process.env.SESSION_DB_PATH || join(DATA_DIR, "sessions.sqlite"));
+
+// Le dossier parent exact du fichier SQLite doit exister avant DatabaseSync,
+// sinon ERR_SQLITE_ERROR (errcode 14) notamment sur Render/Docker.
+try {
+  mkdirSync(dirname(DB_FILE), { recursive: true });
+  accessSync(dirname(DB_FILE), constants.W_OK);
+} catch {
+  DB_FILE = "/tmp/sessions.sqlite";
+  mkdirSync(dirname(DB_FILE), { recursive: true });
+  console.warn(`[store] dossier SQLite non inscriptible, fallback sur ${DB_FILE}`);
+}
 
 const db = new DatabaseSync(DB_FILE);
 db.exec("PRAGMA journal_mode = WAL");
