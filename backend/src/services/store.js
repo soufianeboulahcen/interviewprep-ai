@@ -42,7 +42,18 @@ try {
   console.warn(`[store] dossier SQLite non inscriptible, fallback sur ${DB_FILE}`);
 }
 
-const db = new DatabaseSync(DB_FILE);
+let db;
+try {
+  db = new DatabaseSync(DB_FILE);
+} catch (err) {
+  // Dernier recours (Render/Docker en lecture seule, volume absent...) :
+  // bascule sur /tmp pour que le serveur démarre toujours.
+  const fallback = "/tmp/sessions.sqlite";
+  console.warn(`[store] ouverture SQLite échouée (${err.message}), fallback sur ${fallback}`);
+  DB_FILE = fallback;
+  mkdirSync(dirname(DB_FILE), { recursive: true });
+  db = new DatabaseSync(DB_FILE);
+}
 db.exec("PRAGMA journal_mode = WAL");
 db.exec("PRAGMA foreign_keys = ON");
 db.exec(`

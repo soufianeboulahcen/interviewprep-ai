@@ -14,8 +14,8 @@ RUN npm ci --omit=dev
 # Copier le code source
 COPY src ./src
 
-# S'assurer que le dossier data/ existe au démarrage (SQLite)
-RUN mkdir -p data
+# S'assurer que le dossier data/ existe au démarrage (SQLite), inscriptible par appuser
+RUN mkdir -p /app/data && chown -R appuser:appuser /app/data
 
 # Passer en utilisateur non-root
 USER appuser
