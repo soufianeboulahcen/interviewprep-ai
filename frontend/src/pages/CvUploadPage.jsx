@@ -350,7 +350,7 @@ export default function CvUploadPage({ onExtracted, initialResult }) {
                     <button className="btn secondary" onClick={downloadTxt}>{t("cv.downloadTxt")}</button>
                   </div>
                 )}
-              </section>
+</section>
 
           {/* Carte 2 : Résultats de l'analyse & Profil extrait */}
           <section className="cv-card">
@@ -432,7 +432,7 @@ export default function CvUploadPage({ onExtracted, initialResult }) {
                 <p style={{ margin: 0 }}>{t("cv.noMatchingYet")}</p>
               </div>
             )}
-          </section>
+</section>
         </div>
 
         {/* ================= VOLET DROIT (35%) : COACH IA ================= */}

@@ -29,3 +29,7 @@ __pycache__/
 !.next/
 /frontend/dist/
 /backend/dist/
+
+# SQLite WAL/SHM & Backup files
+*.sqlite-*
+*.bak
