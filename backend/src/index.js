@@ -12,6 +12,13 @@ const app = express();
 const PORT = process.env.PORT || 4001;
 const FRONTEND_ORIGIN = process.env.FRONTEND_ORIGIN || "http://localhost:5174";
 
+// Parse FRONTEND_ORIGIN : accepte plusieurs origines séparées par des virgules,
+// nettoie les espaces et les slashs finaux (ex: "http://localhost:5174, https://mon-projet.vercel.app").
+const corsOrigins = FRONTEND_ORIGIN
+  .split(",")
+  .map((o) => o.trim().replace(/\/+$/, ""))
+  .filter(Boolean);
+
 app.disable("x-powered-by");
 // Minimal security headers (no external dependency needed for an MVP API).
 app.use((req, res, next) => {
@@ -20,7 +27,7 @@ app.use((req, res, next) => {
   res.setHeader("Referrer-Policy", "no-referrer");
   next();
 });
-app.use(cors({ origin: ["http://localhost:5173", "http://localhost:5174"], methods: ["GET", "POST", "PATCH", "DELETE"], allowedHeaders: ["Content-Type"] }));
+app.use(cors({ origin: corsOrigins, methods: ["GET", "POST", "PATCH", "DELETE"], allowedHeaders: ["Content-Type"] }));
 app.use(express.json({ limit: "512kb" }));
 
 app.get("/api/health", (req, res) => {
@@ -37,6 +44,6 @@ app.use("/api/assistant", assistantRouter); // AI Assistant chatbot (separate fr
 app.use(notFound);
 app.use(errorHandler);
 
-app.listen(PORT, () => {
-  console.log(`Backend listening on http://localhost:${PORT} (frontend origin: ${FRONTEND_ORIGIN})`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Backend listening on http://0.0.0.0:${PORT} (frontend origin: ${FRONTEND_ORIGIN})`);
 });
