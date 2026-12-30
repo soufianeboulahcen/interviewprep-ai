@@ -34,6 +34,42 @@ Ouvrez **http://localhost:5174** — le badge doit afficher **API online**.
 
 Production locale : `npm start` (backend) + `npm run build && npm run preview` (frontend).
 
+### Docker (développement & production)
+
+Lancer tout en un clic :
+
+```bash
+docker compose up --build
+```
+
+Le frontend sera accessible sur **http://localhost:5174** et le backend sur **http://localhost:4001**.
+
+**Volumes** : le dossier `./backend/data` est monté en persistante pour la base SQLite.
+Les fichiers `.env` sont chargés depuis le dossier racine (respectant `.gitignore`).
+
+Pour reconstruire les images après avoir modifié les dépendances :
+```bash
+docker compose up --build --force-recreate
+```
+
+### Seed des données de démonstration
+
+Pour initialiser la base de données SQLite avec des profils CV, des fiches de poste et une session d'entretien complète à des fins de démonstration :
+
+```bash
+cd backend && npm run seed
+```
+
+Ou directement depuis le backend :
+```bash
+cd backend && npm run seed
+```
+
+Cela insérera :
+- 2 profils de CV (Ingénieur IA/Data Science, Développeur Full-Stack)
+- 2 fiches de poste détaillées
+- 1 session d'entretien déjà évaluée avec questions/réponses/bilan
+
 ### Données de démonstration
 
 Le dossier **`demo_data/`** contient un CV fictif (`cv-fictif.txt`, aussi en
